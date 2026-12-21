@@ -401,4 +401,24 @@ table.insert(BScats, {
         "AuthenticZClothing.AuthenticGymBottle_Red",
     },
 })
+
+-- Additional Authentic Z items
+table.insert(BScats, {
+    category = "ContH",
+    items = {
+        "AuthenticZClothing.Bag_PAWSBackpackAZ",
+    },
+})
+
+table.insert(BScats, {
+    category = "CraftG",
+    items = {
+        "AuthenticZClothing.KnifeEnd",
+        "AuthenticZClothing.MediumMetalSpike",
+        "AuthenticZClothing.ShortMetalSpear",
+        "AuthenticZClothing.ShortMetalSpike",
+        "AuthenticZClothing.SpikePick",
+    },
+})
+
 end
